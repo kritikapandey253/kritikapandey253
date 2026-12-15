@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081C15"/>
+      <stop offset="0.55" stop-color="#1B4332"/>
+      <stop offset="1" stop-color="#2D6A4F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#95D5B2" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#95D5B2"/>
+      <stop offset="1" stop-color="#D8F3DC"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#40916C" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#74C69D" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <style>
+      .t { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+      .grow { transform-box: fill-box; transform-origin: bottom; animation: g 1.2s ease-out both; }
+      @keyframes g { from { transform: scaleY(0); } to { transform: scaleY(1); } }
+      .draw { stroke-dasharray: 700; animation: d 2s 0.4s ease-out both; }
+      @keyframes d { from { stroke-dashoffset: 700; } to { stroke-dashoffset: 0; } }
+      .pulse { animation: p 2s ease-in-out infinite; }
+      @keyframes p { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Text block -->
+  <g class="t">
+    <text x="70" y="78" fill="#95D5B2" font-size="16" font-weight="700" letter-spacing="4">HR &amp; DATA ANALYST</text>
+    <text x="68" y="148" fill="#FFFFFF" font-size="64" font-weight="800" letter-spacing="-1">Kritika Pandey</text>
+    <text x="70" y="190" fill="#D8F3DC" font-size="21" font-weight="500">Turning people &amp; business data into decisions</text>
+
+    <!-- Skill chips -->
+    <g font-size="14" font-weight="700">
+      <rect x="70" y="220" width="96" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="118" y="241" fill="#D8F3DC" text-anchor="middle">Power BI</text>
+      <rect x="176" y="220" width="92" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="222" y="241" fill="#D8F3DC" text-anchor="middle">Tableau</text>
+      <rect x="278" y="220" width="64" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="310" y="241" fill="#D8F3DC" text-anchor="middle">SQL</text>
+      <rect x="352" y="220" width="86" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="395" y="241" fill="#D8F3DC" text-anchor="middle">Python</text>
+      <rect x="448" y="220" width="78" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="487" y="241" fill="#D8F3DC" text-anchor="middle">Excel</text>
+      <rect x="536" y="220" width="140" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#74C69D" stroke-opacity="0.6"/>
+      <text x="606" y="241" fill="#D8F3DC" text-anchor="middle">AI Automation</text>
+    </g>
+  </g>
+
+  <!-- Dashboard card -->
+  <g transform="translate(800 52)">
+    <rect width="340" height="196" rx="14" fill="#081C15" fill-opacity="0.55" stroke="#74C69D" stroke-opacity="0.35"/>
+    <g class="t">
+      <circle cx="22" cy="24" r="5" fill="#52B788" class="pulse"/>
+      <text x="34" y="29" fill="#D8F3DC" font-size="13" font-weight="700" letter-spacing="1">PEOPLE ANALYTICS</text>
+      <text x="318" y="29" fill="#95D5B2" font-size="12" text-anchor="end">Live insights</text>
+    </g>
+    <!-- axis -->
+    <line x1="22" y1="170" x2="318" y2="170" stroke="#ffffff" stroke-opacity="0.15"/>
+    <!-- bars -->
+    <rect class="grow" style="animation-delay:0s"   x="34"  y="120" width="28" height="50"  rx="4" fill="url(#bar)"/>
+    <rect class="grow" style="animation-delay:.1s"  x="80"  y="100" width="28" height="70"  rx="4" fill="url(#bar)"/>
+    <rect class="grow" style="animation-delay:.2s"  x="126" y="110" width="28" height="60"  rx="4" fill="url(#bar)"/>
+    <rect class="grow" style="animation-delay:.3s"  x="172" y="82"  width="28" height="88"  rx="4" fill="url(#bar)"/>
+    <rect class="grow" style="animation-delay:.4s"  x="218" y="92"  width="28" height="78"  rx="4" fill="url(#bar)"/>
+    <rect class="grow" style="animation-delay:.5s"  x="264" y="60"  width="28" height="110" rx="4" fill="url(#bar)"/>
+    <!-- trend line -->
+    <polyline class="draw" points="48,108 94,88 140,96 186,68 232,76 278,46" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="278" cy="46" r="5" fill="#D8F3DC" class="pulse"/>
+  </g>
+</svg>

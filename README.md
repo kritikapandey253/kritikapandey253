@@ -1,10 +1,10 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2D6A4F&height=200&section=header&text=Kritika%20Pandey&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=HR%20%26%20Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20AI%20Automation&descAlignY=60&descSize=17" width="100%" alt="Kritika Pandey banner" />
+<img src="assets/banner.svg" width="100%" alt="Kritika Pandey | HR & Data Analyst" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=24&duration=3000&pause=1000&color=40916C&center=true&vCenter=true&width=750&lines=Turning+people+%26+business+data+into+decisions;HR+Analytics+%7C+SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Building+Intelli%3A+AI-powered+HR+Analytics+workflows;Open+to+HR+Analyst+%2F+People+Analytics+%2F+BI+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=22&duration=3000&pause=1000&color=40916C&center=true&vCenter=true&width=900&lines=Turning+people+%26+business+data+into+decisions;HR+Analytics+%7C+SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Building+Intelli%3A+AI-powered+HR+Analytics+workflows;Open+to+HR+Analyst+%2F+People+Analytics+%2F+BI+roles" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -91,5 +91,4 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 I'm open to **HR Analyst, People Analytics, HRIS / BI Analyst, and AI Automation roles**. If you're hiring or want to collaborate on a data or AI project, connect with me on [LinkedIn](https://www.linkedin.com/in/kritika-pandey-25b387420), email me at **kritika.pandey253@gmail.com**, or explore my [Portfolio](https://kritikapandey253.github.io/portfolio-hr-analytic/).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2D6A4F&height=100&section=footer" width="100%" alt="footer" />
 </div>

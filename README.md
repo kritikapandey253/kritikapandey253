@@ -11,6 +11,10 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kritika-pandey-25b387420)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2D6A4F?style=for-the-badge&logo=githubpages&logoColor=white)](https://kritikapandey253.github.io/portfolio-hr-analytic/)
+[![Resume](https://img.shields.io/badge/Resume-View-40916C?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/kritikapandey253/portfolio-hr-analytic/blob/main/new%20resume.pdf)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kritika.pandey253@gmail.com)
+
+**🟢 Open to work:** HR Analyst · People Analytics · HRIS / BI Analyst · AI Automation · Navi Mumbai / Remote
 
 </div>
 
@@ -24,6 +28,19 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 - 🗄️ I write **SQL and Python (Pandas, NumPy, Matplotlib, Seaborn)** for data cleaning, EDA, and workforce analysis
 - 🤖 I build **AI agents and automated workflows** using **n8n, Gemini, and Claude** (including **Intelli**, my HR & Data Analytics assistant)
 - 🎯 **Looking for:** HR Analyst · People Analytics Specialist · HRIS / HR Operations Analyst · BI Analyst · AI Automation Specialist roles
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tools |
+|---|---|---|
+| 👥 [**HR Analytics Dashboard — Excel**](https://github.com/kritikapandey253/HR-analytics-excel-dashboard) | Analysed 171 employee records for headcount growth, **27% attrition**, diversity, job levels, tenure stability and manager span of control | Excel · Pivot Tables · Pivot Charts · Slicers |
+| 📉 [**HR Analytics Dashboard — Tableau**](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau) | Workforce & attrition dashboard on **1,470 employee records**: attrition by department, age, gender, education field and job satisfaction | Tableau · Calculated Fields · Parameters |
+| 💳 [**Tata Data Analytics Job Simulation**](https://github.com/kritikapandey253/Tata-data-analytics-job-simulation) | GenAI + EDA driven predictive modelling strategy to target **credit card delinquency** with ethical, data-driven collections interventions | Python · Jupyter · GenAI · EDA |
+| 📱 [**PhonePe UPI Transactions — Power BI**](https://github.com/kritikapandey253/Phone-pe-power-BI) | Tracks users, transaction volume & value, success rate and **MoM growth** across services, age segments and weekday/weekend behaviour | Power BI · DAX · Power Query · Star Schema |
+| ☕ [**Starbucks Nutrition Dashboard — Power BI**](https://github.com/kritikapandey253/Starbucks-data-analytics-dashboard) | Compares calories, caffeine, sugar and protein across beverage categories with custom branding and interactive visuals | Power BI · DAX |
+| 🌐 [**Portfolio Website**](https://kritikapandey253.github.io/portfolio-hr-analytic/) | Personal portfolio with projects, certifications and resume | HTML · CSS · JavaScript |
 
 ---
 
@@ -72,7 +89,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 ### 📬 Let's connect
 
-I'm open to **HR Analyst, People Analytics, HRIS / BI Analyst, and AI Automation roles**. If you're hiring or want to collaborate on a data or AI project, connect with me on [LinkedIn](https://www.linkedin.com/in/kritika-pandey-25b387420) or explore my [Portfolio](https://kritikapandey253.github.io/portfolio-hr-analytic/).
+I'm open to **HR Analyst, People Analytics, HRIS / BI Analyst, and AI Automation roles**. If you're hiring or want to collaborate on a data or AI project, connect with me on [LinkedIn](https://www.linkedin.com/in/kritika-pandey-25b387420), email me at **kritika.pandey253@gmail.com**, or explore my [Portfolio](https://kritikapandey253.github.io/portfolio-hr-analytic/).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=2D6A4F&height=100&section=footer" width="100%" alt="footer" />
 </div>

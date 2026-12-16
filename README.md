@@ -26,7 +26,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 - 📊 I build **interactive dashboards and data models** in Power BI and Tableau (DAX, Power Query, Star Schema)
 - 🗄️ I write **SQL and Python (Pandas, NumPy, Matplotlib, Seaborn)** for data cleaning, EDA, and workforce analysis
-- 🤖 I build **AI agents and automated workflows** using **n8n, Gemini, and Claude** (including **Intelli**, my HR & Data Analytics assistant)
+- 🤖 I build **AI agents and automated workflows** using **n8n, Gemini, and Claude** (including **Intelli**, my HR & Data Analytics assistant, and **Nova**, a voice AI interviewer)
 - 🎯 **Looking for:** HR Analyst · People Analytics Specialist · HRIS / HR Operations Analyst · BI Analyst · AI Automation Specialist roles
 
 ---
@@ -35,6 +35,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 | Project | What it does | Tools |
 |---|---|---|
+| 🎙️ [**Nova — AI Interview Simulator**](https://github.com/kritikapandey253/Nova-AI-Interview-Simulator) · [Live demo](https://kritikapandey253.github.io/portfolio-hr-analytic/nova.html) | Voice-based **AI interview panel** for any job: questions from the job description, spoken questions and answers, follow-ups, **spoken corrections**, communication analytics, scorecard and learning roadmap | n8n · Groq (GPT-OSS) · Firecrawl · Web Speech API · JavaScript |
 | 🤖 [**IntelliDash AI — AI Data Analyst Agent**](https://github.com/kritikapandey253/IntelliDash-AI) | 68-node **n8n + LLM agent**: raw Excel/CSV → validated data, interactive dashboard, SQL / Python / DAX exports and a narrated PPT, with **human-in-the-loop** approval and an in-dashboard AI tutor (Intelli) | n8n · GPT-5-mini · OpenAI TTS · JavaScript · Python |
 | 👥 [**HR Analytics Dashboard — Excel**](https://github.com/kritikapandey253/HR-analytics-excel-dashboard) | Analysed 171 employee records for headcount growth, **27% attrition**, diversity, job levels, tenure stability and manager span of control | Excel · Pivot Tables · Pivot Charts · Slicers |
 | 📉 [**HR Analytics Dashboard — Tableau**](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau) | Workforce & attrition dashboard on **1,470 employee records**: attrition by department, age, gender, education field and job satisfaction | Tableau · Calculated Fields · Parameters |

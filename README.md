@@ -35,6 +35,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 | Project | What it does | Tools |
 |---|---|---|
+| 🤖 [**IntelliDash AI — AI Data Analyst Agent**](https://github.com/kritikapandey253/IntelliDash-AI) | 68-node **n8n + LLM agent**: raw Excel/CSV → validated data, interactive dashboard, SQL / Python / DAX exports and a narrated PPT, with **human-in-the-loop** approval and an in-dashboard AI tutor (Intelli) | n8n · GPT-5-mini · OpenAI TTS · JavaScript · Python |
 | 👥 [**HR Analytics Dashboard — Excel**](https://github.com/kritikapandey253/HR-analytics-excel-dashboard) | Analysed 171 employee records for headcount growth, **27% attrition**, diversity, job levels, tenure stability and manager span of control | Excel · Pivot Tables · Pivot Charts · Slicers |
 | 📉 [**HR Analytics Dashboard — Tableau**](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau) | Workforce & attrition dashboard on **1,470 employee records**: attrition by department, age, gender, education field and job satisfaction | Tableau · Calculated Fields · Parameters |
 | 💳 [**Tata Data Analytics Job Simulation**](https://github.com/kritikapandey253/Tata-data-analytics-job-simulation) | GenAI + EDA driven predictive modelling strategy to target **credit card delinquency** with ethical, data-driven collections interventions | Python · Jupyter · GenAI · EDA |
@@ -47,7 +48,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 ## 🤖 AI & Data Analytics Highlights
 
 - ✅ **Tata Data Analytics Job Simulation:** AI-driven collections strategy using GenAI and exploratory data analysis (EDA) to predict credit card delinquency
-- ✅ **Intelli — AI HR & Data Analytics Agent:** Automated multi-step analytics workflow built with **n8n, Gemini, and Claude** to generate dashboards, SQL queries, DAX measures, and executive reports
+- ✅ **[IntelliDash AI](https://github.com/kritikapandey253/IntelliDash-AI) & Intelli — AI HR & Data Analytics Agent:** Automated multi-step analytics workflow built with **n8n, Gemini, and Claude** to generate dashboards, SQL queries, DAX measures, and executive reports
 - ✅ **Custom AI Assistants:** Built specialized workflows for automated CSV/Excel data cleaning, HR operations, and **PawSanjeevani** (AI triage & pet-care assistant)
 - ✅ **Coding Ninjas Data Analytics Job Bootcamp:** Hands-on specialization in SQL, Python, Advanced Excel, Power BI, and Tableau
 

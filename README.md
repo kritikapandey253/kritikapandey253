@@ -35,7 +35,7 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 - 🎓 **Certificates:** Power BI (Coding Ninjas) · Advanced Excel · Deloitte data analytics · JPMorgan Chase & Co. quantitative analytics · Web & Graphic Designing (ZICA)
 - 💳 **Job simulation:** Tata GenAI Powered Data Analytics (Forage)
-- 📊 **4 live dashboards** published on GitHub Pages: PhonePe, Starbucks and two HR analytics
+- 📊 **4 live dashboards:** [PhonePe](https://kritikapandey253.github.io/Phone-pe-power-BI/) · [Starbucks](https://kritikapandey253.github.io/Starbucks-data-analytics-dashboard/) · [HR Excel](https://kritikapandey253.github.io/HR-analytics-excel-dashboard/) · [HR Tableau](https://kritikapandey253.github.io/HR-Analytics-dashboard-tableau/)
 - 🤖 **AI projects built:** IntelliDash AI, Nova AI Interview Simulator and HALO
 
 ---

@@ -1,7 +1,7 @@
 <!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Kritika Pandey | HR & Data Analyst" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022C22,50:065F46,100:0D9488&height=220&section=header&text=Kritika%20Pandey&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=HR%20%26%20Data%20Analyst%20%7C%20SQL%20%C2%B7%20Python%20%C2%B7%20Power%20BI%20%C2%B7%20Tableau&descSize=20&descAlignY=60" width="100%" alt="Kritika Pandey, HR & Data Analyst"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=800&size=22&duration=3000&pause=1000&color=40916C&center=true&vCenter=true&width=900&lines=Turning+people+%26+business+data+into+decisions;HR+Analytics+%7C+SQL+%7C+Python+%7C+Power+BI+%7C+Tableau;Building+Intelli%3A+AI-powered+HR+Analytics+workflows;Open+to+HR+Analyst+%2F+People+Analytics+%2F+BI+roles" alt="Typing SVG" />
@@ -33,16 +33,14 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Tools |
-|---|---|---|
-| 🎙️ [**Nova — AI Interview Simulator**](https://github.com/kritikapandey253/Nova-AI-Interview-Simulator) · [Live demo](https://kritikapandey253.github.io/portfolio-hr-analytic/nova.html) | Voice-based **AI interview panel** for any job: questions from the job description, spoken questions and answers, follow-ups, **spoken corrections**, communication analytics, scorecard and learning roadmap | n8n · Groq (GPT-OSS) · Firecrawl · Web Speech API · JavaScript |
-| 🤖 [**IntelliDash AI — AI Data Analyst Agent**](https://github.com/kritikapandey253/IntelliDash-AI) · [Live demo](https://kkri.app.n8n.cloud/form/intellidash-demo) | 68-node **n8n + LLM agent**: raw Excel/CSV → validated data, interactive dashboard, SQL / Python / DAX exports and a narrated PPT, with **human-in-the-loop** approval and an in-dashboard AI tutor (Intelli) | n8n · GPT-5-mini · OpenAI TTS · JavaScript · Python |
-| 👥 [**HR Analytics Dashboard — Excel**](https://github.com/kritikapandey253/HR-analytics-excel-dashboard) | Analysed 171 employee records for headcount growth, **27% attrition**, diversity, job levels, tenure stability and manager span of control | Excel · Pivot Tables · Pivot Charts · Slicers |
-| 📉 [**HR Analytics Dashboard — Tableau**](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau) | Workforce & attrition dashboard on **1,470 employee records**: attrition by department, age, gender, education field and job satisfaction | Tableau · Calculated Fields · Parameters |
-| 💳 [**Tata Data Analytics Job Simulation**](https://github.com/kritikapandey253/Tata-data-analytics-job-simulation) | GenAI + EDA driven predictive modelling strategy to target **credit card delinquency** with ethical, data-driven collections interventions | Python · Jupyter · GenAI · EDA |
-| 📱 [**PhonePe UPI Transactions — Power BI**](https://github.com/kritikapandey253/Phone-pe-power-BI) | Tracks users, transaction volume & value, success rate and **MoM growth** across services, age segments and weekday/weekend behaviour | Power BI · DAX · Power Query · Star Schema |
-| ☕ [**Starbucks Nutrition Dashboard — Power BI**](https://github.com/kritikapandey253/Starbucks-data-analytics-dashboard) | Compares calories, caffeine, sugar and protein across beverage categories with custom branding and interactive visuals | Power BI · DAX |
-| 🌐 [**Portfolio Website**](https://kritikapandey253.github.io/portfolio-hr-analytic/) | Personal portfolio with projects, certifications and resume | HTML · CSS · JavaScript |
+- **[Nova — AI Interview Simulator](https://github.com/kritikapandey253/Nova-AI-Interview-Simulator)** · [Live demo](https://kritikapandey253.github.io/portfolio-hr-analytic/nova.html) | n8n · Groq (GPT-OSS) · Firecrawl · Web Speech API · JavaScript<br>Voice-based **AI interview panel** for any job: questions from the job description, spoken questions and answers, follow-ups, **spoken corrections**, communication analytics, scorecard and learning roadmap
+- **[IntelliDash AI — AI Data Analyst Agent](https://github.com/kritikapandey253/IntelliDash-AI)** · [Live demo](https://kkri.app.n8n.cloud/form/intellidash-demo) | n8n · GPT-5-mini · OpenAI TTS · JavaScript · Python<br>68-node **n8n + LLM agent**: raw Excel/CSV → validated data, interactive dashboard, SQL / Python / DAX exports and a narrated PPT, with **human-in-the-loop** approval and an in-dashboard AI tutor (Intelli)
+- **[HR Analytics Dashboard — Excel](https://github.com/kritikapandey253/HR-analytics-excel-dashboard)** | Excel · Pivot Tables · Pivot Charts · Slicers<br>Analysed 171 employee records for headcount growth, **27% attrition**, diversity, job levels, tenure stability and manager span of control
+- **[HR Analytics Dashboard — Tableau](https://github.com/kritikapandey253/HR-Analytics-dashboard-tableau)** | Tableau · Calculated Fields · Parameters<br>Workforce & attrition dashboard on **1,470 employee records**: attrition by department, age, gender, education field and job satisfaction
+- **[Tata Data Analytics Job Simulation](https://github.com/kritikapandey253/Tata-data-analytics-job-simulation)** | Python · Jupyter · GenAI · EDA<br>GenAI + EDA driven predictive modelling strategy to target **credit card delinquency** with ethical, data-driven collections interventions
+- **[PhonePe UPI Transactions — Power BI](https://github.com/kritikapandey253/Phone-pe-power-BI)** | Power BI · DAX · Power Query · Star Schema<br>Tracks users, transaction volume & value, success rate and **MoM growth** across services, age segments and weekday/weekend behaviour
+- **[Starbucks Nutrition Dashboard — Power BI](https://github.com/kritikapandey253/Starbucks-data-analytics-dashboard)** | Power BI · DAX<br>Compares calories, caffeine, sugar and protein across beverage categories with custom branding and interactive visuals
+- **[Portfolio Website](https://kritikapandey253.github.io/portfolio-hr-analytic/)** | HTML · CSS · JavaScript<br>Personal portfolio with projects, certifications and resume
 
 ---
 

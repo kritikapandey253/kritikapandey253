@@ -31,6 +31,15 @@ I'm an **HR & Data Analyst based in Navi Mumbai** with **3+ years of HR domain e
 
 ---
 
+## 🏆 Achievements
+
+- 🎓 **Certificates:** Power BI (Coding Ninjas) · Advanced Excel · Deloitte data analytics · JPMorgan Chase & Co. quantitative analytics · Web & Graphic Designing (ZICA)
+- 💳 **Job simulation:** Tata GenAI Powered Data Analytics (Forage)
+- 📊 **4 live dashboards** published on GitHub Pages: PhonePe, Starbucks and two HR analytics
+- 🤖 **AI projects built:** IntelliDash AI, Nova AI Interview Simulator and HALO
+
+---
+
 ## 🚀 Featured Projects
 
 - **[Nova — AI Interview Simulator](https://github.com/kritikapandey253/Nova-AI-Interview-Simulator)** · [Live demo](https://kritikapandey253.github.io/portfolio-hr-analytic/nova.html) | n8n · Groq (GPT-OSS) · Firecrawl · Web Speech API · JavaScript<br>Voice-based **AI interview panel** for any job: questions from the job description, spoken questions and answers, follow-ups, **spoken corrections**, communication analytics, scorecard and learning roadmap
